@@ -1,8 +1,11 @@
 ## LLM Translation (2026)
-> 47 papers, [archive 2026](./README.md)
+> 50 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-30**|**Evaluating LLM Translation for Prompt-Enhanced ACT-R and Soar Models**|Parth Ganeriwala et.al.|[2611.40487](http://arxiv.org/abs/2611.40487)|<span class="null">—</span>|
+|**2026-11-28**|**Author-Stigmatising Hazards in LLM-Generated Literary Translation: Evaluation and Mitigation through Danmei-EPV**|Yin Zhang et.al.|[2611.39099](http://arxiv.org/abs/2611.39099)|<span class="null">—</span>|
+|**2026-11-26**|**Translated Summary Conditioning for Multilingual Large Language Model Pretraining**|Jiayi Wang et.al.|[2611.35466](http://arxiv.org/abs/2611.35466)|<span class="null">—</span>|
 |**2026-11-24**|**Lost in Translation, Not in Confidence: Benchmarking and Calibrating Multilingual Decision Models**|Mingzhe Du et.al.|[2611.33307](http://arxiv.org/abs/2611.33307)|<span class="null">—</span>|
 |**2026-11-23**|**Hard to Translate, Harder to Detect: Human Analysis Remains Essential in AI Meme Translation**|Olga Zamaraeva et.al.|[2611.30710](http://arxiv.org/abs/2611.30710)|**[link](https://github.com/olzama/hard-to-find)**|
 |**2026-11-14**|**Do Rule-Based Tools Help LLMs Translate Endangered Uralic Languages in the Prompt or over MCP?**|Iaroslav Chelombitko et.al.|[2611.19439](http://arxiv.org/abs/2611.19439)|<span class="null">—</span>|
