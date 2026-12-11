@@ -1,8 +1,9 @@
 ## Document-Level MT (2026)
-> 13 papers, [archive 2026](./README.md)
+> 14 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-05**|**Rewriting Your Own Draft: When and Why It Helps in Document-Level Translation**|Huy Hien Vu et.al.|[2612.08864](http://arxiv.org/abs/2612.08864)|<span class="null">—</span>|
 |**2026-10-14**|**Retrieve What Helps, Only When It Helps: Agentic Reinforcement Learning for Selective Retrieval-Augmented Machine Translation**|Shijun Li et.al.|[2610.19528](http://arxiv.org/abs/2610.19528)|<span class="null">—</span>|
 |**2026-09-23**|**Scaling Attention Head Analysis via Gradient-Based Attribution in Context-Aware Machine Translation**|Paweł Mąka et.al.|[2609.28117](http://arxiv.org/abs/2609.28117)|<span class="null">—</span>|
 |**2026-09-11**|**Doc2FRC: Length-Consistent Document-Level Machine Translation via Fixed-Range Chunking**|Xiaotian Wang et.al.|[2609.12674](http://arxiv.org/abs/2609.12674)|<span class="null">—</span>|

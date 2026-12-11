@@ -1,8 +1,10 @@
 ## Evaluation and Quality Estimation (2026)
-> 57 papers, [archive 2026](./README.md)
+> 59 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**BAE: Machine Translation Evaluation Beyond Semantic Adequacy**|Ching Wing Kwok et.al.|[2612.15964](http://arxiv.org/abs/2612.15964)|**[link](https://github.com/SeleiXi/BAE)**|
+|**2026-12-04**|**Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration**|Hongyi Yang et.al.|[2612.07094](http://arxiv.org/abs/2612.07094)|<span class="null">—</span>|
 |**2026-10-17**|**DAGGER: Deployment-Free Quality Estimation for Generative AI Workflows**|Dimitrios Liakopoulos et.al.|[2611.31252](http://arxiv.org/abs/2611.31252)|<span class="null">—</span>|
 |**2026-10-26**|**The Lay of the Land in Idiom-Translation Quality Estimation**|Malik Marmonier et.al.|[2610.35261](http://arxiv.org/abs/2610.35261)|<span class="null">—</span>|
 |**2026-10-24**|**Refined Assessment for Translation Evaluation: Rethinking Machine Translation Evaluation in the Era of Human-Level Systems**|Dmitry Popov et.al.|[2610.33749](http://arxiv.org/abs/2610.33749)|<span class="null">—</span>|
