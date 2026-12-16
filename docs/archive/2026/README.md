@@ -1,9 +1,9 @@
 ## Archive 2026
-> 353 papers
+> 355 papers
 
 |Keyword|Papers|
 |---|---|
-|[Neural MT](./Neural-MT.md)|71|
+|[Neural MT](./Neural-MT.md)|73|
 |[Multilingual MT](./Multilingual-MT.md)|19|
 |[Low-Resource MT](./Low-Resource-MT.md)|30|
 |[Document-Level MT](./Document-Level-MT.md)|14|

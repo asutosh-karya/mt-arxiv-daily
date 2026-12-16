@@ -1,8 +1,10 @@
 ## Neural MT (2026)
-> 71 papers, [archive 2026](./README.md)
+> 73 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**When Linguistic Annotations Hurt Downstream MT: Causal Evidence from Interlinear Glossed Bribri**|Ernesto Garcia-Estrada et.al.|[2612.22789](http://arxiv.org/abs/2612.22789)|<span class="null">—</span>|
+|**2026-12-12**|**Sindhi-English Conversational Parallel Corpus for Low-Resource Neural Machine Translation**|Ahmed Faraz et.al.|[2612.20129](http://arxiv.org/abs/2612.20129)|<span class="null">—</span>|
 |**2026-12-07**|**Morpheme Boundary Marker Placement in Korean-English Neural Machine Translation**|Jimin Ha et.al.|[2612.11146](http://arxiv.org/abs/2612.11146)|<span class="null">—</span>|
 |**2026-11-30**|**Enhancing sLLM Translation for the Construction Domain via Fine-tuning and Retrieval-Augmented Generation**|Min-Young Yu et.al.|[2611.40458](http://arxiv.org/abs/2611.40458)|<span class="null">—</span>|
 |**2026-11-18**|**Compression Effects on Low-Resource Multilingual Translation**|Abbas Sani et.al.|[2611.24043](http://arxiv.org/abs/2611.24043)|**[link](https://github.com/avvas200/efficient-multilingual-nmt-pilot)**|
