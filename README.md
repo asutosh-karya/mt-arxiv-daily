@@ -397,7 +397,7 @@
 |**2026-12-09**|**CTC-Based Token-to-Frame Knowledge Distillation for End-to-End Speech Translation**|Jianan Chen et.al.|[2612.14442](http://arxiv.org/abs/2612.14442)|null|
 |**2026-12-14**|**Cross-Lingual Voice-Preservation Evaluation in Speech-to-Speech Translation**|Wenrui Liang et.al.|[2612.14337](http://arxiv.org/abs/2612.14337)|**[link](https://github.com/QwenAudio/FunResearch)**|
 |**2026-12-01**|**Grounding and Source Dependence: Complementary Alignment Scoring for S2ST Data Filtering**|Qixu Chen et.al.|[2612.02017](http://arxiv.org/abs/2612.02017)|null|
-|**2026-11-27**|**Babelfish: Balancing Quality and Latency in SimulST**|Shiyang Deng et.al.|[2611.37088](http://arxiv.org/abs/2611.37088)|null|
+|**2026-11-27**|**Babelfish: Balancing Quality and Latency in SimulST**|Shiyang Deng et.al.|[2611.37088](http://arxiv.org/abs/2611.37088)|**[link](https://github.com/timekettle/Babelfish-SimulST)**|
 |**2026-11-24**|**Is Prosody Encoded in the Neural Audio Codec Mimi?**|Nicolas Ballier et.al.|[2611.32795](http://arxiv.org/abs/2611.32795)|null|
 |**2026-11-24**|**S $2$ SCORE: A Textless Unified Evaluation Metric for Speech-to-Speech Translation Systems**|Lalaram Arya et.al.|[2611.29557](http://arxiv.org/abs/2611.29557)|null|
 |**2026-11-20**|**Granary-v2: Scalable Multilingual Speech Data Curation for Predictable and Controllable Model Outputs**|Nithin Rao Koluguri et.al.|[2611.28248](http://arxiv.org/abs/2611.28248)|null|
