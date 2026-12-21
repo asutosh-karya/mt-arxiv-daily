@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<p class="updated"><span class="dot"></span>Updated on 2026.12.16</p>
+<p class="updated"><span class="dot"></span>Updated on 2026.12.21</p>
 
 <nav class="toc">
 <a href="#neural-mt">Neural MT</a>
@@ -24,7 +24,7 @@ layout: default
 
 |Year|Neural MT|Multilingual MT|Low-Resource MT|Document-Level MT|Speech Translation|Simultaneous Translation|LLM Translation|Evaluation and Quality Estimation|Domain Adaptation|Multimodal MT|
 |---|---|---|---|---|---|---|---|---|---|---|
-|[2026](./archive/2026/README.md)|[73](./archive/2026/Neural-MT.md)|[19](./archive/2026/Multilingual-MT.md)|[30](./archive/2026/Low-Resource-MT.md)|[14](./archive/2026/Document-Level-MT.md)|[89](./archive/2026/Speech-Translation.md)|[11](./archive/2026/Simultaneous-Translation.md)|[52](./archive/2026/LLM-Translation.md)|[59](./archive/2026/Evaluation-and-Quality-Estimation.md)|[1](./archive/2026/Domain-Adaptation.md)|[7](./archive/2026/Multimodal-MT.md)|
+|[2026](./archive/2026/README.md)|[73](./archive/2026/Neural-MT.md)|[19](./archive/2026/Multilingual-MT.md)|[30](./archive/2026/Low-Resource-MT.md)|[14](./archive/2026/Document-Level-MT.md)|[90](./archive/2026/Speech-Translation.md)|[11](./archive/2026/Simultaneous-Translation.md)|[52](./archive/2026/LLM-Translation.md)|[59](./archive/2026/Evaluation-and-Quality-Estimation.md)|[1](./archive/2026/Domain-Adaptation.md)|[7](./archive/2026/Multimodal-MT.md)|
 |[2025](./archive/2025/README.md)|[10](./archive/2025/Neural-MT.md)|[15](./archive/2025/Multilingual-MT.md)|[26](./archive/2025/Low-Resource-MT.md)|[25](./archive/2025/Document-Level-MT.md)||[17](./archive/2025/Simultaneous-Translation.md)|[28](./archive/2025/LLM-Translation.md)|[17](./archive/2025/Evaluation-and-Quality-Estimation.md)||[13](./archive/2025/Multimodal-MT.md)|
 |[2024](./archive/2024/README.md)||[33](./archive/2024/Multilingual-MT.md)|[20](./archive/2024/Low-Resource-MT.md)|[13](./archive/2024/Document-Level-MT.md)||[18](./archive/2024/Simultaneous-Translation.md)|[4](./archive/2024/LLM-Translation.md)||[1](./archive/2024/Domain-Adaptation.md)|[6](./archive/2024/Multimodal-MT.md)|
 |[2023](./archive/2023/README.md)||[16](./archive/2023/Multilingual-MT.md)|[4](./archive/2023/Low-Resource-MT.md)|[13](./archive/2023/Document-Level-MT.md)||[21](./archive/2023/Simultaneous-Translation.md)|||[1](./archive/2023/Domain-Adaptation.md)|[11](./archive/2023/Multimodal-MT.md)|
@@ -385,6 +385,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**LIVoice-Simul Technical Report**|Hao Guo et.al.|[2612.26159](http://arxiv.org/abs/2612.26159)|<span class="null">—</span>|
 |**2026-12-09**|**CTC-Based Token-to-Frame Knowledge Distillation for End-to-End Speech Translation**|Jianan Chen et.al.|[2612.14442](http://arxiv.org/abs/2612.14442)|<span class="null">—</span>|
 |**2026-12-14**|**Cross-Lingual Voice-Preservation Evaluation in Speech-to-Speech Translation**|Wenrui Liang et.al.|[2612.14337](http://arxiv.org/abs/2612.14337)|**[link](https://github.com/QwenAudio/FunResearch)**|
 |**2026-12-01**|**Grounding and Source Dependence: Complementary Alignment Scoring for S2ST Data Filtering**|Qixu Chen et.al.|[2612.02017](http://arxiv.org/abs/2612.02017)|<span class="null">—</span>|

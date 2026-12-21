@@ -1,5 +1,5 @@
 ## Archive 2026
-> 355 papers
+> 356 papers
 
 |Keyword|Papers|
 |---|---|
@@ -7,7 +7,7 @@
 |[Multilingual MT](./Multilingual-MT.md)|19|
 |[Low-Resource MT](./Low-Resource-MT.md)|30|
 |[Document-Level MT](./Document-Level-MT.md)|14|
-|[Speech Translation](./Speech-Translation.md)|89|
+|[Speech Translation](./Speech-Translation.md)|90|
 |[Simultaneous Translation](./Simultaneous-Translation.md)|11|
 |[LLM Translation](./LLM-Translation.md)|52|
 |[Evaluation and Quality Estimation](./Evaluation-and-Quality-Estimation.md)|59|

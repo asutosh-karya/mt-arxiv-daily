@@ -1,8 +1,9 @@
 ## Speech Translation (2026)
-> 89 papers, [archive 2026](./README.md)
+> 90 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**LIVoice-Simul Technical Report**|Hao Guo et.al.|[2612.26159](http://arxiv.org/abs/2612.26159)|<span class="null">—</span>|
 |**2026-12-09**|**CTC-Based Token-to-Frame Knowledge Distillation for End-to-End Speech Translation**|Jianan Chen et.al.|[2612.14442](http://arxiv.org/abs/2612.14442)|<span class="null">—</span>|
 |**2026-12-14**|**Cross-Lingual Voice-Preservation Evaluation in Speech-to-Speech Translation**|Wenrui Liang et.al.|[2612.14337](http://arxiv.org/abs/2612.14337)|**[link](https://github.com/QwenAudio/FunResearch)**|
 |**2026-12-01**|**Grounding and Source Dependence: Complementary Alignment Scoring for S2ST Data Filtering**|Qixu Chen et.al.|[2612.02017](http://arxiv.org/abs/2612.02017)|<span class="null">—</span>|
