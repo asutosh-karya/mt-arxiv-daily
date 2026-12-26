@@ -1,8 +1,10 @@
 ## LLM Translation (2026)
-> 52 papers, [archive 2026](./README.md)
+> 54 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-18**|**Can LLMs Translate What Words Don't Say? A Difficulty-Stratified Evaluation of Bangla Idiom Translation**|Shuchismita Anwar et.al.|[2612.31653](http://arxiv.org/abs/2612.31653)|<span class="null">—</span>|
+|**2026-12-18**|**How Well Can LLMs Translate Emergency Warnings? An Evaluation of Translation Quality Using Human Error Annotations**|Kemal Kurniawan et.al.|[2612.30044](http://arxiv.org/abs/2612.30044)|<span class="null">—</span>|
 |**2026-12-09**|**PacìMT: Advancing Machine Translation for Underserved Eastern Lombard**|Edoardo Signoroni et.al.|[2612.15190](http://arxiv.org/abs/2612.15190)|<span class="null">—</span>|
 |**2026-12-03**|**SQLConsensus: Confidence Estimation in Text-to-SQL from Structural and Execution Agreement**|Jaeyun Park et.al.|[2612.05176](http://arxiv.org/abs/2612.05176)|<span class="null">—</span>|
 |**2026-11-30**|**Evaluating LLM Translation for Prompt-Enhanced ACT-R and Soar Models**|Parth Ganeriwala et.al.|[2611.40487](http://arxiv.org/abs/2611.40487)|<span class="null">—</span>|

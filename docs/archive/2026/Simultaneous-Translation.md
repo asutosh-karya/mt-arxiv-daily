@@ -1,8 +1,9 @@
 ## Simultaneous Translation (2026)
-> 11 papers, [archive 2026](./README.md)
+> 12 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization**|Lixin Wu et.al.|[2612.36232](http://arxiv.org/abs/2612.36232)|**[link](https://github.com/netease-youdao/Confucius4-T3PO)**|
 |**2026-11-04**|**SnakeTranslate: Weakly Supervised Policy Learning from Offline Parallel Text for Simultaneous Translation**|Yu Pu et.al.|[2611.28055](http://arxiv.org/abs/2611.28055)|<span class="null">—</span>|
 |**2026-12-07**|**SimEvolve: Self-Evolving Simultaneous Speech Translation Capabilities from Offline Data Without Explicit Latency Optimization**|Haotian Tan et.al.|[2610.35042](http://arxiv.org/abs/2610.35042)|**[link](https://github.com/human-ai-lab/SimEvolve)**|
 |**2026-09-17**|**Dynamic Lagging using Stable-Prefix Training for Simultaneous Translation**|Hieu Hoang et.al.|[2609.05799](http://arxiv.org/abs/2609.05799)|<span class="null">—</span>|

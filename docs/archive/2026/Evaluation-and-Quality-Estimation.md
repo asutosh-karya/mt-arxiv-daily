@@ -1,8 +1,9 @@
 ## Evaluation and Quality Estimation (2026)
-> 59 papers, [archive 2026](./README.md)
+> 60 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-18**|**A Tiny Head Is All You Need: Quality Estimation Head for Frozen LLMs**|Tu Anh Dinh et.al.|[2612.30741](http://arxiv.org/abs/2612.30741)|<span class="null">—</span>|
 |**2026-12-10**|**BAE: Machine Translation Evaluation Beyond Semantic Adequacy**|Ching Wing Kwok et.al.|[2612.15964](http://arxiv.org/abs/2612.15964)|**[link](https://github.com/SeleiXi/BAE)**|
 |**2026-12-04**|**Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration**|Hongyi Yang et.al.|[2612.07094](http://arxiv.org/abs/2612.07094)|<span class="null">—</span>|
 |**2026-10-17**|**DAGGER: Deployment-Free Quality Estimation for Generative AI Workflows**|Dimitrios Liakopoulos et.al.|[2611.31252](http://arxiv.org/abs/2611.31252)|<span class="null">—</span>|

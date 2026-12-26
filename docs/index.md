@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<p class="updated"><span class="dot"></span>Updated on 2026.12.21</p>
+<p class="updated"><span class="dot"></span>Updated on 2026.12.26</p>
 
 <nav class="toc">
 <a href="#neural-mt">Neural MT</a>
@@ -24,7 +24,7 @@ layout: default
 
 |Year|Neural MT|Multilingual MT|Low-Resource MT|Document-Level MT|Speech Translation|Simultaneous Translation|LLM Translation|Evaluation and Quality Estimation|Domain Adaptation|Multimodal MT|
 |---|---|---|---|---|---|---|---|---|---|---|
-|[2026](./archive/2026/README.md)|[73](./archive/2026/Neural-MT.md)|[19](./archive/2026/Multilingual-MT.md)|[30](./archive/2026/Low-Resource-MT.md)|[14](./archive/2026/Document-Level-MT.md)|[90](./archive/2026/Speech-Translation.md)|[11](./archive/2026/Simultaneous-Translation.md)|[52](./archive/2026/LLM-Translation.md)|[59](./archive/2026/Evaluation-and-Quality-Estimation.md)|[1](./archive/2026/Domain-Adaptation.md)|[7](./archive/2026/Multimodal-MT.md)|
+|[2026](./archive/2026/README.md)|[74](./archive/2026/Neural-MT.md)|[19](./archive/2026/Multilingual-MT.md)|[31](./archive/2026/Low-Resource-MT.md)|[14](./archive/2026/Document-Level-MT.md)|[92](./archive/2026/Speech-Translation.md)|[12](./archive/2026/Simultaneous-Translation.md)|[54](./archive/2026/LLM-Translation.md)|[60](./archive/2026/Evaluation-and-Quality-Estimation.md)|[1](./archive/2026/Domain-Adaptation.md)|[7](./archive/2026/Multimodal-MT.md)|
 |[2025](./archive/2025/README.md)|[10](./archive/2025/Neural-MT.md)|[15](./archive/2025/Multilingual-MT.md)|[26](./archive/2025/Low-Resource-MT.md)|[25](./archive/2025/Document-Level-MT.md)||[17](./archive/2025/Simultaneous-Translation.md)|[28](./archive/2025/LLM-Translation.md)|[17](./archive/2025/Evaluation-and-Quality-Estimation.md)||[13](./archive/2025/Multimodal-MT.md)|
 |[2024](./archive/2024/README.md)||[33](./archive/2024/Multilingual-MT.md)|[20](./archive/2024/Low-Resource-MT.md)|[13](./archive/2024/Document-Level-MT.md)||[18](./archive/2024/Simultaneous-Translation.md)|[4](./archive/2024/LLM-Translation.md)||[1](./archive/2024/Domain-Adaptation.md)|[6](./archive/2024/Multimodal-MT.md)|
 |[2023](./archive/2023/README.md)||[16](./archive/2023/Multilingual-MT.md)|[4](./archive/2023/Low-Resource-MT.md)|[13](./archive/2023/Document-Level-MT.md)||[21](./archive/2023/Simultaneous-Translation.md)|||[1](./archive/2023/Domain-Adaptation.md)|[11](./archive/2023/Multimodal-MT.md)|
@@ -39,6 +39,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-18**|**Can LLMs Translate What Words Don't Say? A Difficulty-Stratified Evaluation of Bangla Idiom Translation**|Shuchismita Anwar et.al.|[2612.31653](http://arxiv.org/abs/2612.31653)|<span class="null">—</span>|
 |**2026-12-14**|**When Linguistic Annotations Hurt Downstream MT: Causal Evidence from Interlinear Glossed Bribri**|Ernesto Garcia-Estrada et.al.|[2612.22789](http://arxiv.org/abs/2612.22789)|<span class="null">—</span>|
 |**2026-12-12**|**Sindhi-English Conversational Parallel Corpus for Low-Resource Neural Machine Translation**|Ahmed Faraz et.al.|[2612.20129](http://arxiv.org/abs/2612.20129)|<span class="null">—</span>|
 |**2026-12-07**|**Morpheme Boundary Marker Placement in Korean-English Neural Machine Translation**|Jimin Ha et.al.|[2612.11146](http://arxiv.org/abs/2612.11146)|<span class="null">—</span>|
@@ -215,6 +216,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-23**|**Majstroj: Benchmarking Machine Translation from Classical Chinese into Esperanto with Limited Parallel Data**|Junhong Liang et.al.|[2612.39538](http://arxiv.org/abs/2612.39538)|<span class="null">—</span>|
 |**2026-11-08**|**Out of Parameters, Saved by Syntax: UD-PrMPT for Parser Augmented Low Resource Machine Translation**|Emma Thronson et.al.|[2611.11597](http://arxiv.org/abs/2611.11597)|<span class="null">—</span>|
 |**2026-10-29**|**Mobilizing the Archive: Bitext Extraction at Scale from Archival Documents for Extremely Low-resource Languages**|Chutong Meng et.al.|[2610.40233](http://arxiv.org/abs/2610.40233)|<span class="null">—</span>|
 |**2026-10-17**|**GLOSS-MT: Controllable Low-Resource Machine Translation with an Editable Dictionary**|Mich-Seth Owusu et.al.|[2610.24730](http://arxiv.org/abs/2610.24730)|**[link](https://github.com/GhanaOpenAI/gloss-mt)**|
@@ -385,11 +387,13 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**RAPM: Retrieval-Augmented Pragmatic Mapper for Speech-to-Speech Translation**|Xiaoyang Luo et.al.|[2612.36535](http://arxiv.org/abs/2612.36535)|<span class="null">—</span>|
+|**2026-12-22**|**Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation**|Haoyuan Yang et.al.|[2612.30247](http://arxiv.org/abs/2612.30247)|<span class="null">—</span>|
 |**2026-12-16**|**LIVoice-Simul Technical Report**|Hao Guo et.al.|[2612.26159](http://arxiv.org/abs/2612.26159)|<span class="null">—</span>|
 |**2026-12-09**|**CTC-Based Token-to-Frame Knowledge Distillation for End-to-End Speech Translation**|Jianan Chen et.al.|[2612.14442](http://arxiv.org/abs/2612.14442)|<span class="null">—</span>|
 |**2026-12-14**|**Cross-Lingual Voice-Preservation Evaluation in Speech-to-Speech Translation**|Wenrui Liang et.al.|[2612.14337](http://arxiv.org/abs/2612.14337)|**[link](https://github.com/QwenAudio/FunResearch)**|
 |**2026-12-01**|**Grounding and Source Dependence: Complementary Alignment Scoring for S2ST Data Filtering**|Qixu Chen et.al.|[2612.02017](http://arxiv.org/abs/2612.02017)|<span class="null">—</span>|
-|**2026-11-27**|**Babelfish: Balancing Quality and Latency in SimulST**|Shiyang Deng et.al.|[2611.37088](http://arxiv.org/abs/2611.37088)|**[link](https://github.com/timekettle/Babelfish-SimulST)**|
+|**2026-11-27**|**Babelfish: Balancing Quality and Latency in SimulST**|Shiyang Deng et.al.|[2611.37088](http://arxiv.org/abs/2611.37088)|<span class="null">—</span>|
 |**2026-11-24**|**Is Prosody Encoded in the Neural Audio Codec Mimi?**|Nicolas Ballier et.al.|[2611.32795](http://arxiv.org/abs/2611.32795)|<span class="null">—</span>|
 |**2026-11-24**|**S $2$ SCORE: A Textless Unified Evaluation Metric for Speech-to-Speech Translation Systems**|Lalaram Arya et.al.|[2611.29557](http://arxiv.org/abs/2611.29557)|<span class="null">—</span>|
 |**2026-11-20**|**Granary-v2: Scalable Multilingual Speech Data Curation for Predictable and Controllable Model Outputs**|Nithin Rao Koluguri et.al.|[2611.28248](http://arxiv.org/abs/2611.28248)|<span class="null">—</span>|
@@ -480,6 +484,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization**|Lixin Wu et.al.|[2612.36232](http://arxiv.org/abs/2612.36232)|**[link](https://github.com/netease-youdao/Confucius4-T3PO)**|
 |**2026-11-04**|**SnakeTranslate: Weakly Supervised Policy Learning from Offline Parallel Text for Simultaneous Translation**|Yu Pu et.al.|[2611.28055](http://arxiv.org/abs/2611.28055)|<span class="null">—</span>|
 |**2026-12-07**|**SimEvolve: Self-Evolving Simultaneous Speech Translation Capabilities from Offline Data Without Explicit Latency Optimization**|Haotian Tan et.al.|[2610.35042](http://arxiv.org/abs/2610.35042)|**[link](https://github.com/human-ai-lab/SimEvolve)**|
 |**2026-09-17**|**Dynamic Lagging using Stable-Prefix Training for Simultaneous Translation**|Hieu Hoang et.al.|[2609.05799](http://arxiv.org/abs/2609.05799)|<span class="null">—</span>|
@@ -562,6 +567,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-18**|**Can LLMs Translate What Words Don't Say? A Difficulty-Stratified Evaluation of Bangla Idiom Translation**|Shuchismita Anwar et.al.|[2612.31653](http://arxiv.org/abs/2612.31653)|<span class="null">—</span>|
+|**2026-12-18**|**How Well Can LLMs Translate Emergency Warnings? An Evaluation of Translation Quality Using Human Error Annotations**|Kemal Kurniawan et.al.|[2612.30044](http://arxiv.org/abs/2612.30044)|<span class="null">—</span>|
 |**2026-12-09**|**PacìMT: Advancing Machine Translation for Underserved Eastern Lombard**|Edoardo Signoroni et.al.|[2612.15190](http://arxiv.org/abs/2612.15190)|<span class="null">—</span>|
 |**2026-12-03**|**SQLConsensus: Confidence Estimation in Text-to-SQL from Structural and Execution Agreement**|Jaeyun Park et.al.|[2612.05176](http://arxiv.org/abs/2612.05176)|<span class="null">—</span>|
 |**2026-11-30**|**Evaluating LLM Translation for Prompt-Enhanced ACT-R and Soar Models**|Parth Ganeriwala et.al.|[2611.40487](http://arxiv.org/abs/2611.40487)|<span class="null">—</span>|
@@ -651,6 +658,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-18**|**A Tiny Head Is All You Need: Quality Estimation Head for Frozen LLMs**|Tu Anh Dinh et.al.|[2612.30741](http://arxiv.org/abs/2612.30741)|<span class="null">—</span>|
 |**2026-12-10**|**BAE: Machine Translation Evaluation Beyond Semantic Adequacy**|Ching Wing Kwok et.al.|[2612.15964](http://arxiv.org/abs/2612.15964)|**[link](https://github.com/SeleiXi/BAE)**|
 |**2026-12-04**|**Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration**|Hongyi Yang et.al.|[2612.07094](http://arxiv.org/abs/2612.07094)|<span class="null">—</span>|
 |**2026-10-17**|**DAGGER: Deployment-Free Quality Estimation for Generative AI Workflows**|Dimitrios Liakopoulos et.al.|[2611.31252](http://arxiv.org/abs/2611.31252)|<span class="null">—</span>|
