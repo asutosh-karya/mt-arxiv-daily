@@ -5,7 +5,7 @@
 |:---------|:-----------------------|:---------|:------|:------|
 |**2026-12-22**|**RAPM: Retrieval-Augmented Pragmatic Mapper for Speech-to-Speech Translation**|Xiaoyang Luo et.al.|[2612.36535](http://arxiv.org/abs/2612.36535)|<span class="null">—</span>|
 |**2026-12-22**|**Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation**|Haoyuan Yang et.al.|[2612.30247](http://arxiv.org/abs/2612.30247)|<span class="null">—</span>|
-|**2026-12-16**|**LIVoice-Simul Technical Report**|Hao Guo et.al.|[2612.26159](http://arxiv.org/abs/2612.26159)|<span class="null">—</span>|
+|**2026-12-16**|**LIVoice-Simul Technical Report**|Hao Guo et.al.|[2612.26159](http://arxiv.org/abs/2612.26159)|**[link](https://github.com/Tencent/LIVoice-Simul)**|
 |**2026-12-09**|**CTC-Based Token-to-Frame Knowledge Distillation for End-to-End Speech Translation**|Jianan Chen et.al.|[2612.14442](http://arxiv.org/abs/2612.14442)|<span class="null">—</span>|
 |**2026-12-14**|**Cross-Lingual Voice-Preservation Evaluation in Speech-to-Speech Translation**|Wenrui Liang et.al.|[2612.14337](http://arxiv.org/abs/2612.14337)|**[link](https://github.com/QwenAudio/FunResearch)**|
 |**2026-12-01**|**Grounding and Source Dependence: Complementary Alignment Scoring for S2ST Data Filtering**|Qixu Chen et.al.|[2612.02017](http://arxiv.org/abs/2612.02017)|<span class="null">—</span>|
