@@ -1,8 +1,9 @@
 ## Neural MT (2026)
-> 74 papers, [archive 2026](./README.md)
+> 75 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**RhaetoChat: Post-edited Chat Data for Rhaeto-Romance Languages**|Angela Heldstab et.al.|[2612.46697](http://arxiv.org/abs/2612.46697)|<span class="null">—</span>|
 |**2026-12-18**|**Can LLMs Translate What Words Don't Say? A Difficulty-Stratified Evaluation of Bangla Idiom Translation**|Shuchismita Anwar et.al.|[2612.31653](http://arxiv.org/abs/2612.31653)|<span class="null">—</span>|
 |**2026-12-14**|**When Linguistic Annotations Hurt Downstream MT: Causal Evidence from Interlinear Glossed Bribri**|Ernesto Garcia-Estrada et.al.|[2612.22789](http://arxiv.org/abs/2612.22789)|<span class="null">—</span>|
 |**2026-12-12**|**Sindhi-English Conversational Parallel Corpus for Low-Resource Neural Machine Translation**|Ahmed Faraz et.al.|[2612.20129](http://arxiv.org/abs/2612.20129)|<span class="null">—</span>|

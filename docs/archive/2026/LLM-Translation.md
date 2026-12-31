@@ -1,16 +1,17 @@
 ## LLM Translation (2026)
-> 54 papers, [archive 2026](./README.md)
+> 55 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
 |**2026-12-18**|**Can LLMs Translate What Words Don't Say? A Difficulty-Stratified Evaluation of Bangla Idiom Translation**|Shuchismita Anwar et.al.|[2612.31653](http://arxiv.org/abs/2612.31653)|<span class="null">—</span>|
+|**2026-12-30**|**PolyClone: Probe-Anchored Multi-Domain Model Extraction**|Jeonghyun Lee et.al.|[2612.31139](http://arxiv.org/abs/2612.31139)|<span class="null">—</span>|
 |**2026-12-18**|**How Well Can LLMs Translate Emergency Warnings? An Evaluation of Translation Quality Using Human Error Annotations**|Kemal Kurniawan et.al.|[2612.30044](http://arxiv.org/abs/2612.30044)|<span class="null">—</span>|
 |**2026-12-09**|**PacìMT: Advancing Machine Translation for Underserved Eastern Lombard**|Edoardo Signoroni et.al.|[2612.15190](http://arxiv.org/abs/2612.15190)|<span class="null">—</span>|
 |**2026-12-03**|**SQLConsensus: Confidence Estimation in Text-to-SQL from Structural and Execution Agreement**|Jaeyun Park et.al.|[2612.05176](http://arxiv.org/abs/2612.05176)|<span class="null">—</span>|
 |**2026-11-30**|**Evaluating LLM Translation for Prompt-Enhanced ACT-R and Soar Models**|Parth Ganeriwala et.al.|[2611.40487](http://arxiv.org/abs/2611.40487)|<span class="null">—</span>|
 |**2026-11-28**|**Author-Stigmatising Hazards in LLM-Generated Literary Translation: Evaluation and Mitigation through Danmei-EPV**|Yin Zhang et.al.|[2611.39099](http://arxiv.org/abs/2611.39099)|<span class="null">—</span>|
 |**2026-11-26**|**Translated Summary Conditioning for Multilingual Large Language Model Pretraining**|Jiayi Wang et.al.|[2611.35466](http://arxiv.org/abs/2611.35466)|<span class="null">—</span>|
-|**2026-11-24**|**Lost in Translation, Not in Confidence: Benchmarking and Calibrating Multilingual Decision Models**|Mingzhe Du et.al.|[2611.33307](http://arxiv.org/abs/2611.33307)|<span class="null">—</span>|
+|**2026-12-30**|**Lost in Translation, Not in Confidence: Benchmarking and Calibrating Multilingual Decision Models**|Mingzhe Du et.al.|[2611.33307](http://arxiv.org/abs/2611.33307)|<span class="null">—</span>|
 |**2026-11-23**|**Hard to Translate, Harder to Detect: Human Analysis Remains Essential in AI Meme Translation**|Olga Zamaraeva et.al.|[2611.30710](http://arxiv.org/abs/2611.30710)|**[link](https://github.com/olzama/hard-to-find)**|
 |**2026-11-14**|**Do Rule-Based Tools Help LLMs Translate Endangered Uralic Languages in the Prompt or over MCP?**|Iaroslav Chelombitko et.al.|[2611.19439](http://arxiv.org/abs/2611.19439)|<span class="null">—</span>|
 |**2026-11-07**|**Pole or Vector? Encoders Capture Bangla Compound Verbs, but LLMs Read Them Literally**|Md. Asaduzzaman Shuvo et.al.|[2611.10909](http://arxiv.org/abs/2611.10909)|**[link](https://github.com/ashuvo25/Pole_OR_Vector)**|
