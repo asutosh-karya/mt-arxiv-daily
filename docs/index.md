@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<p class="updated"><span class="dot"></span>Updated on 2026.12.31</p>
+<p class="updated"><span class="dot"></span>Updated on 2027.01.01</p>
 
 <nav class="toc">
 <a href="#neural-mt">Neural MT</a>
